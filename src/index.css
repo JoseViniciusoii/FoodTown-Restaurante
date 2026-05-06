@@ -1,0 +1,86 @@
+:root {
+  --cor-fundo: #F58A07; /* Laranja da logo */
+  --cor-primaria: #2F1B0A; /* Marrom escuro da logo */
+  --cor-texto-claro: #FFFFFF;
+  --cor-fundo-claro: #FFF5E6; /* Um creme para áreas de leitura */
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cor-fundo-claro);
+  color: var(--cor-primaria);
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.welcome-section h2 {
+  font-size: 2.5rem;
+  color: var(--cor-primaria);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+  font-weight: bold;
+  color: var(--cor-primaria);
+  font-size: 1.5rem;
+}
+
+.section-title hr {
+  flex: 1;
+  border: 1px solid var(--cor-fundo);
+}
+
+.main-footer {
+  background-color: var(--cor-primaria);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.contact-map-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background-color: var(--cor-primaria);
+  color: white;
+  padding: 60px 5%;
+  margin-top: 50px;
+  text-align: left;
+}
+
+.contact-info h3 {
+  color: var(--cor-fundo);
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.social-links {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* No mobile, o mapa fica embaixo das informações */
+@media (max-width: 768px) {
+  .contact-map-section {
+    grid-template-columns: 1fr;
+  }
+}

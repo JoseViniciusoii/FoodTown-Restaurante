@@ -1,0 +1,81 @@
+.pagamento-container {
+    padding: 40px 20px;
+    background-color: #fffaf5;
+    min-height: calc(100vh - 160px);
+    display: flex;
+    justify-content: center;
+}
+
+.resumo-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.resumo-box h2 {
+    color: #2b1a12;
+    border-bottom: 2px solid #F58A07;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.item-linha {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.total-destaque {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #ccc;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.4rem;
+    color: #2b1a12;
+}
+
+.forma-pagamento {
+    margin-top: 30px;
+}
+
+.forma-pagamento h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #2b1a12;
+}
+
+.forma-pagamento select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+.finalizar-btn {
+    width: 100%;
+    background-color: #F58A07;
+    color: white;
+    border: none;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.finalizar-btn:hover:not(:disabled) {
+    background-color: #2b1a12;
+}
+
+.finalizar-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
