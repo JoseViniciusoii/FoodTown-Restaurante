@@ -1,0 +1,216 @@
+📘 Guia de Integração - Backend FoodTown
+
+🔗 Conexão com o banco
+
+Arquivo: `supabase.js`
+
+* Responsável por conectar o site ao Supabase
+* Deve ser importado em TODAS as páginas
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="supabase.js"></script>
+
+
+---
+
+🔐 Autenticação
+
+Arquivo: `login.js`
+
+Funções disponíveis:
+
+cadastrar()
+
+* Cria novo usuário
+* Campos necessários:
+
+  * nome
+  * cpf
+  * endereço
+  * email
+  * senha
+
+login()
+
+Faz login do usuário
+Salva dados no `localStorage`
+Redireciona:
+
+admin → admin.html
+cliente → cliente.html
+
+---
+
+ 🛒 Produtos (Cardápio)
+
+Arquivo: produtos.js
+
+carregarProdutos()
+
+* Busca produtos do banco
+* Retorna lista para exibição
+* Frontend deve montar os cards
+
+---
+
+🛒 Carrinho
+
+Arquivo: carrinho.js
+
+adicionarCarrinho(idProduto)
+
+Adiciona produto ao carrinho
+
+buscarCarrinho()
+
+Retorna itens do carrinho do usuário
+
+removerDoCarrinho(id)
+
+Remove item
+
+atualizarQuantidade(id, qtd)
+
+Atualiza quantidade
+
+calcularTotal(carrinho)`
+
+Retorna valor total
+
+finalizarPedido()`
+
+* Cria pedido
+* Salva itens
+* Limpa carrinho
+
+---
+
+📦 Histórico de Pedidos
+
+Arquivo: historico.js
+
+buscarHistorico()
+
+* Retorna pedidos do usuário logado
+* Inclui itens e produtos
+
+---
+
+👑 Admin - Pedidos
+
+Arquivo: admin.js
+
+buscarTodosPedidos()
+
+* Retorna TODOS os pedidos
+* Inclui:
+
+  * cliente
+  * itens
+  * produtos
+
+---
+
+🛠️ Admin - Produtos (CRUD)
+
+Arquivo: admin-produtos.js
+
+buscarProdutos()
+
+Lista produtos
+
+adicionarProduto()
+
+Cria produto
+
+editarProduto(id)
+Atualiza produto
+
+removerProduto(id)
+
+Deleta produto
+
+---
+
+👤 Perfil
+
+Arquivo: perfil.js
+
+carregarPerfil()
+
+Preenche formulário com dados do usuário
+
+salvarPerfil()
+
+Atualiza dados no banco
+
+---
+
+🔐 Controle de acesso
+
+O usuário fica salvo no navegador:
+
+javascript
+const usuario = JSON.parse(localStorage.getItem("usuario"));
+
+
+Campos disponíveis:
+
+id
+nome
+tipo (admin ou cliente)
+
+---
+
+🔄 Navegação esperada
+
+login → redireciona automaticamente
+cliente → cliente.html
+admin → admin.html
+
+
+
+⚠️ IMPORTANTE
+
+Sempre importar os scripts necessários na página
+Sempre verificar se usuário está logado
+Nunca deixar página admin sem proteção
+
+---
+
+🎯 Responsabilidade do Frontend
+
+Você deve:
+
+Criar layout (HTML/CSS)
+Criar menu e navegação
+Criar carrossel
+Criar cards de produtos
+Conectar botões com funções JS
+
+---
+
+🧠 Exemplo de uso
+
+html
+<button onclick="adicionarCarrinho('ID_DO_PRODUTO')">
+  Adicionar ao carrinho
+</button>
+
+
+---
+
+✅ Backend já pronto
+
+Banco de dados
+Lógica de pedidos
+Carrinho persistente
+Autenticação
+CRUD completo
+
+---
+
+🚀 Objetivo final
+
+Integrar o visual com os scripts já prontos.
